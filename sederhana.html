@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard Covid-19 Sleman</title>
+    <style>
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        background-color: #ffffff;
+        font-family: "Times New Roman", serif;
+      }
+
+      .header {
+        text-align: center;
+        padding: 15px 0;
+        background: white;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .header h1 {
+        margin: 0;
+        font-size: 24px;
+        color: #000;
+      }
+
+      .dashboard-container {
+        width: 100%;
+        height: calc(100vh - 65px);
+        overflow: auto;
+      }
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        min-width: 1280px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Dashboard Covid-19 Sleman</h1>
+    </div>
+
+    <div class="dashboard-container">
+      <iframe src="http://localhost:7080/mapstore/#/dashboard/21?mode=view&showViewerTopBar=false"></iframe>
+    </div>
+  </body>
+</html>
